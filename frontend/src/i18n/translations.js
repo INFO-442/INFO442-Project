@@ -40,6 +40,7 @@ export const translations = {
     "language.tr": "Turkish",
     "language.am": "Amharic",
     "language.ar": "Arabic",
+    "language.und": "Unknown",
 
     "dashboard.welcome": "Welcome,",
     "dashboard.welcomeLoading": "Welcome!",
@@ -167,6 +168,7 @@ export const translations = {
     "language.tr": "Turco",
     "language.am": "Amárico",
     "language.ar": "Árabe",
+    "language.und": "Desconocido",
 
     "dashboard.welcome": "Bienvenido/a,",
     "dashboard.welcomeLoading": "¡Bienvenido/a!",
@@ -294,6 +296,7 @@ export const translations = {
     "language.tr": "Tiếng Thổ Nhĩ Kỳ",
     "language.am": "Tiếng Amhara",
     "language.ar": "Tiếng Ả Rập",
+    "language.und": "Không xác định",
 
     "dashboard.welcome": "Chào mừng,",
     "dashboard.welcomeLoading": "Chào mừng!",
@@ -421,6 +424,7 @@ export const translations = {
     "language.tr": "土耳其语",
     "language.am": "阿姆哈拉语",
     "language.ar": "阿拉伯语",
+    "language.und": "未知",
 
     "dashboard.welcome": "欢迎，",
     "dashboard.welcomeLoading": "欢迎！",
@@ -548,6 +552,7 @@ export const translations = {
     "language.tr": "터키어",
     "language.am": "암하라어",
     "language.ar": "아랍어",
+    "language.und": "알 수 없음",
 
     "dashboard.welcome": "환영합니다,",
     "dashboard.welcomeLoading": "환영합니다!",
@@ -675,6 +680,7 @@ export const translations = {
     "language.tr": "Türkçe",
     "language.am": "Amharca",
     "language.ar": "Arapça",
+    "language.und": "Bilinmiyor",
 
     "dashboard.welcome": "Hoş geldiniz,",
     "dashboard.welcomeLoading": "Hoş geldiniz!",
@@ -802,6 +808,7 @@ export const translations = {
     "language.tr": "ቱርክኛ",
     "language.am": "አማርኛ",
     "language.ar": "አረብኛ",
+    "language.und": "የማይታወቅ",
 
     "dashboard.welcome": "እንኳን ደህና መጡ፣",
     "dashboard.welcomeLoading": "እንኳን ደህና መጡ!",
@@ -929,6 +936,7 @@ export const translations = {
     "language.tr": "التركية",
     "language.am": "الأمهرية",
     "language.ar": "العربية",
+    "language.und": "غير معروف",
 
     "dashboard.welcome": "مرحبًا،",
     "dashboard.welcomeLoading": "مرحبًا!",
