@@ -9,6 +9,7 @@ function LanguageSelector() {
   const { t, language, setLanguage } = useLanguage();
   const [open, setOpen] = useState(false);
   const selectorRef = useRef(null);
+  const toggleRef = useRef(null);
   const { session } = useAuth();
 
   useEffect(() => {
@@ -19,7 +20,10 @@ function LanguageSelector() {
     }
 
     function handleEscape(event) {
-      if (event.key === "Escape") setOpen(false);
+      if (event.key === "Escape") {
+        setOpen(false);
+        toggleRef.current?.focus();
+      }
     }
 
     document.addEventListener("mousedown", handleClickOutside);
@@ -35,6 +39,7 @@ function LanguageSelector() {
   async function chooseLanguage(code) {
     setLanguage(code);
     setOpen(false);
+    toggleRef.current?.focus();
     if (session) {
         await supabase
         .from("restaurants")
@@ -47,6 +52,7 @@ function LanguageSelector() {
     <div className={styles.selector} ref={selectorRef}>
       <button
         type="button"
+        ref={toggleRef}
         className={styles.toggle}
         onClick={() => setOpen(!open)}
         aria-expanded={open}
