@@ -289,8 +289,8 @@ function RegenerateAIButton({ createdAt, onClick, label, cooldownLabel }) {
 }
 
 function RatingsSection({ feedback, timeRange }) {
-  const { t } = useLanguage();
-  const series = buildRatingSeries(feedback ?? [], timeRange);
+  const { t, language } = useLanguage();
+  const series = buildRatingSeries(feedback ?? [], timeRange, language);
   return <div className={dashboardCSS.ratings}>
       <h3>{t("dashboard.ratingChart")}</h3>
       <RatingChart series={series}/>
