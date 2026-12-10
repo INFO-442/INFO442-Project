@@ -294,10 +294,11 @@ export const getAllResponsesAndQuestionsForEachFeedback = async (supabase, feedb
 /**
  * Formats the label shown under a rating chart bucket.
  * @param {Date} date First day of the bucket.
+ * @param {string} locale Interface language used to format the date.
  * @returns {string} Short label such as "Nov 3".
  */
-function bucketLabel(date) {
-  return date.toLocaleDateString(undefined, { month: "short", day: "numeric" })
+function bucketLabel(date, locale) {
+  return date.toLocaleDateString(locale, { month: "short", day: "numeric" })
 }
 
 /**
@@ -305,9 +306,10 @@ function bucketLabel(date) {
  * One bucket per day for the 7-day range, one bucket per week otherwise.
  * @param {Array<{rating: number, submitted_at: string}>} feedback Feedback rows in the selected range.
  * @param {number|string} timeRange Number of days in the range, or an empty string for all time.
+ * @param {string} locale Interface language used to format the bucket labels.
  * @returns {Array<{label: string, isWeek: boolean, avg: number|null, count: number}>} Buckets in chronological order.
  */
-export const buildRatingSeries = function(feedback, timeRange) {
+export const buildRatingSeries = function(feedback, timeRange, locale = "en") {
   if (!feedback || feedback.length === 0) return []
 
   const days = timeRange === "" ? null : Number(timeRange)
@@ -330,7 +332,7 @@ export const buildRatingSeries = function(feedback, timeRange) {
     buckets.push({
       start: time,
       end: time + bucketMs,
-      label: bucketLabel(bucketStart),
+      label: bucketLabel(bucketStart, locale),
       isWeek: bucketSize === 7,
       total: 0,
       count: 0,
