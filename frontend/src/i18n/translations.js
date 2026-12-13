@@ -276,7 +276,7 @@ export const translations = {
     "customer.invalid": "Este enlace de comentarios no es válido. Pida al restaurante uno nuevo.",
     "customer.voice": "Escuchando... (Español) — toque DETENER para terminar",
     "customer.stop": "STOP",
-    "customer.rec": "GRAB",
+    "customer.rec": "GRABAR",
   },
   vi: {
     "nav.dashboard": "Bảng điều khiển",
