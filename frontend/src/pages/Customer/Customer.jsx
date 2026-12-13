@@ -46,6 +46,17 @@ function CustomerPage() {
   function setAnswer(questionId, value) {
     setAnswers((current) => ({ ...current, [questionId]: value }))
   }
+  function toggleAnswer(questionId, value) {
+    setAnswers((current) => {
+      if (current[questionId] === value) {
+        const next = { ...current }
+        delete next[questionId]
+        return next
+      }
+
+      return { ...current, [questionId]: value }
+    })
+  }
   function appendAnswer(questionId, value) {
     setAnswers((current) => ({ ...current, [questionId]: (questionId in current ? current[questionId] : "") + value }))
   }
@@ -256,7 +267,7 @@ function CustomerPage() {
                     className={
                       answers[question.id] === value ? customerCSS.chipOn : customerCSS.chip
                     }
-                    onClick={() => setAnswer(question.id, value)}
+                    onClick={() => toggleAnswer(question.id, value)}
                   >
                     {value}
                   </button>
@@ -269,14 +280,14 @@ function CustomerPage() {
                 <button
                   type="button"
                   className={answers[question.id] === true ? customerCSS.chipOn : customerCSS.chip}
-                  onClick={() => setAnswer(question.id, true)}
+                  onClick={() => toggleAnswer(question.id, true)}
                 >
                   {t("customer.yes")}
                 </button>
                 <button
                   type="button"
                   className={answers[question.id] === false ? customerCSS.chipOn : customerCSS.chip}
-                  onClick={() => setAnswer(question.id, false)}
+                  onClick={() => toggleAnswer(question.id, false)}
                 >
                   {t("customer.no")}
                 </button>
