@@ -94,13 +94,7 @@ function CustomerPage() {
   }
 
   function startOver() {
-    setFeedbackId(crypto.randomUUID())
-    setRating(0)
-    setAnswers({})
-    setVoiceUsed({})
-    setSubmitted(false)
-    setError("")
-    setRatingError(false)
+    window.location.reload()
   }
 
 
