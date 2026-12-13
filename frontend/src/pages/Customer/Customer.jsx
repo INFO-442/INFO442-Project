@@ -236,7 +236,9 @@ function CustomerPage() {
                 )}
                 </div>
                 <button type="button" disabled={!isMicrophoneAvailable} className={`${customerCSS.voice_button}
-                ${voiceQID === question.id ? customerCSS.listening : ""}`} onClick={() => handleVoice(question.id)}>
+                ${voiceQID === question.id ? customerCSS.listening : ""}
+                ${language === "es" ? customerCSS.spanish : ""}
+                ${language === "tr" ? customerCSS.turkish : ""}`} onClick={() => handleVoice(question.id)}>
                   {voiceQID === question.id ? t("customer.stop") : t("customer.rec")}
                 </button>
               </div>

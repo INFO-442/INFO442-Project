@@ -90,6 +90,7 @@
   display: flex;
   justify-content: center;
   align-items: center;
+  white-space: nowrap;
 }
 
 .voice_button:disabled {
@@ -100,6 +101,14 @@
 .voice_button.listening {
   background-color: var(--color-error);
   color: var(--bg);
+}
+
+.voice_button.spanish {
+  font-size: 0.65em;
+}
+
+.voice_button.turkish {
+  font-size: 0.85em;
 }
 
 .textarea {
