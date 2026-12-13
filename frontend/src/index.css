@@ -1,7 +1,16 @@
+@font-face {
+  font-family: "Noto Ethiopic";
+  src: url("/NotoSansEthiopic.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+
 @import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap");
 :root {
-  --font-body: "Inter", Arial, sans-serif;
-  --font-heading: "Playfair Display", Georgia, serif;
+  --font-body: "Inter", Arial, sans-serif, "Noto Ethiopic";
+  --font-heading: "Playfair Display", Georgia, serif, "Noto Ethiopic";
   --color-primary: #c2410c;
   --color-primary-hover: #9a3412;
   --color-secondary: #f59e0b;
@@ -13,6 +22,7 @@
     font-size: 16px;
   }
 }
+
 
 body {
   margin: 0;
