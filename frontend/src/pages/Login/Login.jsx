@@ -50,6 +50,7 @@ function LoginPage() {
           {t("login.email")}
           <input
             type="email"
+            dir="ltr"
             placeholder="owner@restaurant.com"
             className={errors.email ? styles.invalid : ""}
             value={email}
@@ -62,6 +63,7 @@ function LoginPage() {
           {t("login.password")}
           <input
             type="password"
+            dir="ltr"
             className={errors.password ? styles.invalid : ""}
             value={password}
             onChange={(event) => setPassword(event.target.value)}
