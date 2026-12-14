@@ -232,7 +232,7 @@ function Filters({search, rating, sentiment, sort, setSearch, setRating, setSent
         <input className={feedbackCSS.search} value={search} type="text" required minLength="2"
         placeholder={t("feedback.search")} onChange={(e) =>
         setSearch(e.target.value.toLocaleLowerCase())}/>
-        <select value={rating} onChange={(e) => setRating(e.target.value)}>
+        <select aria-label={t("feedback.label.rating")} value={rating} onChange={(e) => setRating(e.target.value)}>
           <option value="">{t("feedback.rating")}: {t("feedback.all")}</option>
           <option value="5">{t("feedback.rating")}: 5</option>
           <option value="4">{t("feedback.rating")}: 4</option>
@@ -240,13 +240,13 @@ function Filters({search, rating, sentiment, sort, setSearch, setRating, setSent
           <option value="2">{t("feedback.rating")}: 2</option>
           <option value="1">{t("feedback.rating")}: 1</option>
         </select>
-        <select value={sentiment} onChange={(e) => setSentiment(e.target.value)}>
+        <select aria-label={t("feedback.label.sentiment")} value={sentiment} onChange={(e) => setSentiment(e.target.value)}>
           <option value="">{t("feedback.sentiment")}: {t("feedback.all")}</option>
           <option value="Positive">{t("feedback.sentiment")}: {t("dashboard.sentiment.positive")}</option>
           <option value="Neutral">{t("feedback.sentiment")}: {t("dashboard.sentiment.neutral")}</option>
           <option value="Negative">{t("feedback.sentiment")}: {t("dashboard.sentiment.negative")}</option>
         </select>
-        <select value={sort} onChange={(e) => setSort(e.target.value)}>
+        <select aria-label={t("feedback.label.sort")} value={sort} onChange={(e) => setSort(e.target.value)}>
           <option value="new">{t("feedback.sort.new")}</option>
           <option value="old">{t("feedback.sort.old")}</option>
           <option value="high">{t("feedback.sort.high")}</option>
